@@ -9,20 +9,20 @@ func main() {
 		fruits, len(fruits), cap(fruits))
 
 	// Slice dinámico
-	permisos := []string{"leer", "editar"}
-	permisos = append(permisos, "ejecutar")
-	// permisos = append(permisos, "eliminar", "crear")
+	permissions := []string{"leer", "editar"}
+	permissions = append(permissions, "ejecutar")
+	// permissions = append(permissions, "eliminar", "crear")
 
 	// Slice con capacidad inicial reservada
-	idsUsuarios := make([]int, 0, 5)
-	idsUsuarios = append(idsUsuarios, 101, 102, 103)
+	idsUsers := make([]int, 0, 5)
+	idsUsers = append(idsUsers, 101, 102, 103)
 
 	// Rebanar un slice (del índice 0 al 2, sin incluir el 2)
-	primerosDosPermisos := permisos[0:2]
+	firsttwopermits := permissions[0:2]
 
-	fmt.Printf("Permisos: %v | len=%d | cap=%d\n",
-		permisos, len(permisos), cap(permisos))
-	fmt.Printf("Primeros dos permisos: %v\n", primerosDosPermisos)
-	fmt.Printf("IDs usuarios: %v | len=%d | cap=%d\n",
-		idsUsuarios, len(idsUsuarios), cap(idsUsuarios))
+	fmt.Printf("Permissions: %v | len=%d | cap=%d\n",
+		permissions, len(permissions), cap(permissions))
+	fmt.Printf("First two permits: %v\n", firsttwopermits)
+	fmt.Printf("IDs users: %v | len=%d | cap=%d\n",
+		idsUsers, len(idsUsers), cap(idsUsers))
 }
