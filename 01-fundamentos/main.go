@@ -1,27 +1,67 @@
 package main
 
-import "fmt"
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+)
 
-const appNombre = "API Pedidos"
+func leerEntero(reader *bufio.Reader, mensaje string) (int, error) {
+	fmt.Print(mensaje)
+	linea, err := reader.ReadString('\n')
+	if err != nil {
+		return 0, err
+	}
+	return strconv.Atoi(strings.TrimSpace(linea))
+}
+
+func leernombres(reader *bufio.Reader, mensaje string) (string, error) {
+	fmt.Print(mensaje)
+	linea, err := reader.ReadString('\n')
+	if err != nil {
+		return "", err
+	}
+	return strings.TrimSpace(linea), nil
+}
 
 func main() {
-	// 1. Declaración con var y valores cero
-	var intentosFallidos int
-	var tokenActual string
-	var bloqueado bool
 
-	fmt.Printf("Inicial -> intentos: %d | token: %q | bloqueado: %t\n",
-		intentosFallidos, tokenActual, bloqueado)
+	reader := bufio.NewReader(os.Stdin)
 
-	// 2. Asignación corta (:=) y tipos primitivos
-	servicio := appNombre
-	reintentosMax := 3
-	timeoutSeg := 2.5
-	habilitado := true
+	num1, err := leerEntero(reader, "Ingresa el primer número entero: ")
+	if err != nil {
+		fmt.Println("Entrada inválida para el primer número:", err)
+		return
+	}
 
-	// 3. Conversión explícita de tipos
-	tiempoTotalEstimado := float64(reintentosMax) * timeoutSeg
+	num2, err := leerEntero(reader, "Ingresa el segundo número entero: ")
+	if err != nil {
+		fmt.Println("Entrada inválida para el segundo número:", err)
+		return
+	}
 
-	fmt.Printf("Servicio: %s | Habilitado: %t | Tiempo máx: %.2fs\n",
-		servicio, habilitado, tiempoTotalEstimado)
+	nombre1, err := leernombres(reader, "Ingresa los nombres: ")
+	if err != nil {
+		fmt.Println("Entrada inválida para los nombres:", err)
+		return
+	}
+
+	nombre2, err := leernombres(reader, "Ingresa los apellidos: ")
+	if err != nil {
+		fmt.Println("Entrada inválida para los apellidos:", err)
+		return
+	}
+
+	fmt.Printf("La suma de %d y %d es %d \n", num1, num2, num1+num2)
+	fmt.Printf("La resta de %d y %d es %d \n", num1, num2, num1-num2)
+	fmt.Printf("La multiplicación de %d y %d es %d \n", num1, num2, num1*num2)
+	if num2 != 0 {
+		fmt.Printf("La división de %d entre %d es %.2f\n", num1, num2, float64(num1)/float64(num2))
+	} else {
+		fmt.Println("No se puede dividir entre cero")
+	}
+
+	fmt.Printf("El nombre completo es: %s %s \n", nombre1, nombre2)
 }
