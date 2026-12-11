@@ -1,11 +1,7 @@
 package main
 
 import (
-	"bufio"
 	"fmt"
-	"os"
-	"strconv"
-	"strings"
 )
 
 type Perfil struct {
@@ -13,7 +9,7 @@ type Perfil struct {
 	Rol     string
 }
 
-type Usuario struct {
+type User struct {
 	ID     int
 	Name   string
 	Email  string
@@ -21,7 +17,36 @@ type Usuario struct {
 	Perfil Perfil
 }
 
-func ReadText(scanner *bufio.Scanner, mensaje string) string {
+func main() {
+	u1 := User{
+		ID:     1,
+		Name:   "Ana",
+		Email:  "ana@gmail.com",
+		Active: true,
+		Perfil: Perfil{
+			Country: "Colombia",
+			Rol:     "admin",
+		},
+	}
+
+	u2 := User{
+		ID:    1,
+		Name:  "Ana",
+		Email: "ana@gmail.com",
+	}
+
+	// Modificar campos con el operador punto
+	u2.Active = true
+	u2.Perfil.Country = "Colombia"
+	u2.Perfil.Rol = "admin"
+
+	fmt.Printf("Usuario 1: %+v\n", u1)
+	fmt.Printf("Usuario 2: ID: %d | Name: %s | Email: %s | Rol: %s | Activo: %t | Country: %s | Rol: %s\n",
+		u2.ID, u2.Name, u2.Email, u2.Perfil.Rol, u2.Active, u2.Perfil.Country, u2.Perfil.Rol)
+	fmt.Printf("¿u1 y u2 son iguales? %t\n", u1 == u2)
+}
+
+/*func ReadText(scanner *bufio.Scanner, mensaje string) string {
 	fmt.Print(mensaje)
 	if scanner.Scan() {
 		return strings.TrimSpace(scanner.Text())
@@ -75,4 +100,4 @@ func main() {
 		fmt.Printf("[%d] ID=%d | %s (%s) | Country=%s | Role=%s | Active=%t\n",
 			i+1, u.ID, u.Name, u.Email, u.Perfil.Country, u.Perfil.Rol, u.Active)
 	}
-}
+}*/
