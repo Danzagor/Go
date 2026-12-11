@@ -8,60 +8,60 @@ import (
 	"strings"
 )
 
-func leerEntero(reader *bufio.Reader, mensaje string) (int, error) {
-	fmt.Print(mensaje)
-	linea, err := reader.ReadString('\n')
+func readinteger(reader *bufio.Reader, message string) (int, error) {
+	fmt.Print(message)
+	line, err := reader.ReadString('\n')
 	if err != nil {
 		return 0, err
 	}
-	return strconv.Atoi(strings.TrimSpace(linea))
+	return strconv.Atoi(strings.TrimSpace(line))
 }
 
-func leernombres(reader *bufio.Reader, mensaje string) (string, error) {
-	fmt.Print(mensaje)
-	linea, err := reader.ReadString('\n')
+func readnames(reader *bufio.Reader, message string) (string, error) {
+	fmt.Print(message)
+	line, err := reader.ReadString('\n')
 	if err != nil {
 		return "", err
 	}
-	return strings.TrimSpace(linea), nil
+	return strings.TrimSpace(line), nil
 }
 
 func main() {
 
 	reader := bufio.NewReader(os.Stdin)
 
-	num1, err := leerEntero(reader, "Ingresa el primer número entero: ")
+	num1, err := readinteger(reader, "Enter the first integer: ")
 	if err != nil {
-		fmt.Println("Entrada inválida para el primer número:", err)
+		fmt.Println("Invalid input for the first number:", err)
 		return
 	}
 
-	num2, err := leerEntero(reader, "Ingresa el segundo número entero: ")
+	num2, err := readinteger(reader, "Enter the second integer: ")
 	if err != nil {
-		fmt.Println("Entrada inválida para el segundo número:", err)
+		fmt.Println("Invalid input for the second number:", err)
 		return
 	}
 
-	nombre1, err := leernombres(reader, "Ingresa los nombres: ")
+	nombre1, err := readnames(reader, "Enter the first name: ")
 	if err != nil {
-		fmt.Println("Entrada inválida para los nombres:", err)
+		fmt.Println("Invalid input for the first name:", err)
 		return
 	}
 
-	nombre2, err := leernombres(reader, "Ingresa los apellidos: ")
+	nombre2, err := readnames(reader, "Enter the last name: ")
 	if err != nil {
-		fmt.Println("Entrada inválida para los apellidos:", err)
+		fmt.Println("Invalid input for the last name:", err)
 		return
 	}
 
-	fmt.Printf("La suma de %d y %d es %d \n", num1, num2, num1+num2)
-	fmt.Printf("La resta de %d y %d es %d \n", num1, num2, num1-num2)
-	fmt.Printf("La multiplicación de %d y %d es %d \n", num1, num2, num1*num2)
+	fmt.Printf("The sum of %d and %d is %d \n", num1, num2, num1+num2)
+	fmt.Printf("The difference of %d and %d is %d \n", num1, num2, num1-num2)
+	fmt.Printf("The product of %d and %d is %d \n", num1, num2, num1*num2)
 	if num2 != 0 {
-		fmt.Printf("La división de %d entre %d es %.2f\n", num1, num2, float64(num1)/float64(num2))
+		fmt.Printf("The division of %d by %d is %.2f\n", num1, num2, float64(num1)/float64(num2))
 	} else {
-		fmt.Println("No se puede dividir entre cero")
+		fmt.Println("Cannot divide by zero")
 	}
 
-	fmt.Printf("El nombre completo es: %s %s \n", nombre1, nombre2)
+	fmt.Printf("The full name is: %s %s \n", nombre1, nombre2)
 }
