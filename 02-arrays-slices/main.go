@@ -20,6 +20,14 @@ func main() {
 	// Rebanar un slice (del índice 0 al 2, sin incluir el 2)
 	firsttwopermits := permissions[0:2]
 
+	breakfast := []string{"eggs", "bread", "chocolate"}
+	fmt.Printf("Breakfast: %v | len=%d | cap=%d\n",
+		breakfast, len(breakfast), cap(breakfast))
+
+	breakfast = append(breakfast, "coffee", "milk")
+	fmt.Printf("Breakfast: %v | len=%d | cap=%d\n",
+		breakfast, len(breakfast), cap(breakfast))
+
 	fmt.Printf("Permissions: %v | len=%d | cap=%d\n",
 		permissions, len(permissions), cap(permissions))
 	fmt.Printf("First two permits: %v\n", firsttwopermits)
