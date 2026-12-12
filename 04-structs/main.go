@@ -6,7 +6,7 @@ import (
 
 type Profile struct {
 	Country string
-	Rol     string
+	Role    string
 }
 
 type User struct {
@@ -25,7 +25,7 @@ func main() {
 		Active: true,
 		Profile: Profile{
 			Country: "Colombia",
-			Rol:     "admin",
+			Role:    "admin",
 		},
 	}
 
@@ -38,11 +38,11 @@ func main() {
 	// Modificar campos con el operador punto
 	u2.Active = true
 	u2.Profile.Country = "Colombia"
-	u2.Profile.Rol = "admin"
+	u2.Profile.Role = "admin"
 
 	fmt.Printf("Usuario 1: %+v\n", u1)
-	fmt.Printf("Usuario 2: ID: %d | Name: %s | Email: %s | Rol: %s | Activo: %t | Country: %s | Rol: %s\n",
-		u2.ID, u2.Name, u2.Email, u2.Profile.Rol, u2.Active, u2.Profile.Country, u2.Profile.Rol)
+	fmt.Printf("Usuario 2: ID: %d | Name: %s | Email: %s | Role: %s | Active: %t | Country: %s | Role: %s\n",
+		u2.ID, u2.Name, u2.Email, u2.Profile.Role, u2.Active, u2.Profile.Country, u2.Profile.Role)
 	fmt.Printf("¿u1 y u2 son iguales? %t\n", u1 == u2)
 }
 
@@ -71,7 +71,7 @@ func main() {
 		name := ReadText(scanner, "Name: ")
 		email := ReadText(scanner, "Email: ")
 		country := ReadText(scanner, "Country: ")
-		rol := ReadText(scanner, "Role (e.g., admin, user): ")
+		role := ReadText(scanner, "Role (e.g., admin, user): ")
 
 		activeText := strings.ToLower(ReadText(scanner, "Is active? (y/n): "))
 		activo := activeText == "y" || activeText == "yes" || activeText == "true"
@@ -81,9 +81,9 @@ func main() {
 			Name:   name,
 			Email:  email,
 			Active: activo,
-			Perfil: Perfil{
+			Profile: Profile{
 				Country: country,
-				Rol:     rol,
+				Role:     role,
 			},
 		}
 
@@ -98,6 +98,6 @@ func main() {
 	fmt.Printf("\n    Total de usuarios registrados: %d    \n", len(users))
 	for i, u := range users {
 		fmt.Printf("[%d] ID=%d | %s (%s) | Country=%s | Role=%s | Active=%t\n",
-			i+1, u.ID, u.Name, u.Email, u.Perfil.Country, u.Perfil.Rol, u.Active)
+			i+1, u.ID, u.Name, u.Email, u.Profile.Country, u.Profile.Role, u.Active)
 	}
 }*/
