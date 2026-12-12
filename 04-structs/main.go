@@ -4,17 +4,17 @@ import (
 	"fmt"
 )
 
-type Perfil struct {
+type Profile struct {
 	Country string
 	Rol     string
 }
 
 type User struct {
-	ID     int
-	Name   string
-	Email  string
-	Active bool
-	Perfil Perfil
+	ID      int
+	Name    string
+	Email   string
+	Active  bool
+	Profile Profile
 }
 
 func main() {
@@ -23,7 +23,7 @@ func main() {
 		Name:   "Ana",
 		Email:  "ana@gmail.com",
 		Active: true,
-		Perfil: Perfil{
+		Profile: Profile{
 			Country: "Colombia",
 			Rol:     "admin",
 		},
@@ -37,12 +37,12 @@ func main() {
 
 	// Modificar campos con el operador punto
 	u2.Active = true
-	u2.Perfil.Country = "Colombia"
-	u2.Perfil.Rol = "admin"
+	u2.Profile.Country = "Colombia"
+	u2.Profile.Rol = "admin"
 
 	fmt.Printf("Usuario 1: %+v\n", u1)
 	fmt.Printf("Usuario 2: ID: %d | Name: %s | Email: %s | Rol: %s | Activo: %t | Country: %s | Rol: %s\n",
-		u2.ID, u2.Name, u2.Email, u2.Perfil.Rol, u2.Active, u2.Perfil.Country, u2.Perfil.Rol)
+		u2.ID, u2.Name, u2.Email, u2.Profile.Rol, u2.Active, u2.Profile.Country, u2.Profile.Rol)
 	fmt.Printf("¿u1 y u2 son iguales? %t\n", u1 == u2)
 }
 
