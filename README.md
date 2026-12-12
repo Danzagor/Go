@@ -22,7 +22,8 @@ Bienvenido a mi bitácora personal de **Go (Golang)** 🎯. Aquí guardo mis exp
 | `01-fundamentos/` | 🔤 Primeros pasos y E/S | `bufio.Reader`, `strconv.Atoi`, retornos `(valor, error)` y lógica condicional |
 | `02-arrays-slices/` | 🍕 Rebanadas y memoria | Arrays fijos vs. *slices*, `len` vs. `cap`, `make`, `append` y *slicing* |
 | `03-maps/` | 🗝️ Diccionarios clave-valor | Lectura/escritura, comprobación segura con `ok` y `delete` |
-| `04-.../` | 🚀 Próximas estaciones | *Structs*, funciones, métodos, interfaces y pruebas |
+| `04-structs/` | 🚀 |
+| `05-funciones y métodos` | 😊 |
 
 ---
 
