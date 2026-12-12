@@ -22,8 +22,8 @@ Bienvenido a mi bitácora personal de **Go (Golang)** 🎯. Aquí guardo mis exp
 | `01-fundamentos/` | 🔤 Primeros pasos y E/S | `bufio.Reader`, `strconv.Atoi`, retornos `(valor, error)` y lógica condicional |
 | `02-arrays-slices/` | 🍕 Rebanadas y memoria | Arrays fijos vs. *slices*, `len` vs. `cap`, `make`, `append` y *slicing* |
 | `03-maps/` | 🗝️ Diccionarios clave-valor | Lectura/escritura, comprobación segura con `ok` y `delete` |
-| `04-structs/` | 🚀 |
-| `05-funciones y métodos` | 😊 |
+| `04-structs/` | 🚀 Almacenar datos de un usuario | `u2.` para agregar datos, Un struct anidado con otro struct y comparación de structs `==` |
+| `05-funciones y métodos` | 😊 Creación de funciones | `newuser()` para crear un usuario con datos de él, y función `Disabled()` para poner en estado inactivo a cualquier usuario creado |
 
 ---
 
