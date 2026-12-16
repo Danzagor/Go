@@ -19,11 +19,11 @@ Bienvenido a mi bitácora personal de **Go (Golang)** 🎯. Aquí guardo mis exp
 
 | 📁 Carpeta | 🎯 Misión | 🧠 Trucos y conceptos entrenados |
 | :--- | :--- | :--- |
-| `01-fundamentos/` | 🔤 Primeros pasos y E/S | `bufio.Reader`, `strconv.Atoi`, retornos `(valor, error)` y lógica condicional |
-| `02-arrays-slices/` | 🍕 Rebanadas y memoria | Arrays fijos vs. *slices*, `len` vs. `cap`, `make`, `append` y *slicing* |
-| `03-maps/` | 🗝️ Diccionarios clave-valor | Lectura/escritura, comprobación segura con `ok` y `delete` |
-| `04-structs/` | 🚀 Almacenar datos de un usuario | `u2.` para agregar datos, Un struct anidado con otro struct y comparación de structs `==` |
-| `05-funciones y métodos` | 😊 Creación de funciones | `newuser()` para crear un usuario con datos de él, y función `Disabled()` para poner en estado inactivo a cualquier usuario creado |
+| `01-Fundamentos/` | 🔤 Primeros pasos y E/S | `bufio.Reader`, `strconv.Atoi`, retornos `(valor, error)` y lógica condicional |
+| `02-Arrays-Slices/` | 🍕 Rebanadas y memoria | Arrays fijos vs. *slices*, `len` vs. `cap`, `make`, `append` y *slicing* |
+| `03-Maps/` | 🗝️ Diccionarios clave-valor | Lectura/escritura, comprobación segura con `ok` y `delete` |
+| `04-Structs/` | 🚀 Almacenar datos de un usuario | `u2.` para agregar datos, Un struct anidado con otro struct y comparación de structs `==` |
+| `05-Funciones y Métodos` | 😊 Creación de funciones | `newuser()` para crear un usuario con datos de él, y función `Disabled()` para poner en estado inactivo a cualquier usuario creado |
 | `06-Punteros` | 👆 Asignar un puntero | `*User` para crear un puntero a una variable en este caso user `&User` Para obtener la dirección de memoria de esa variable |
 | `07-Practica de calculadora` | 🧮 Creación de una calculadora | Se puso a prueba mucho de los conocimientos aprendidos en este repositorio para hacer una calculadora sencilla |
 
