@@ -24,6 +24,8 @@ Bienvenido a mi bitácora personal de **Go (Golang)** 🎯. Aquí guardo mis exp
 | `03-maps/` | 🗝️ Diccionarios clave-valor | Lectura/escritura, comprobación segura con `ok` y `delete` |
 | `04-structs/` | 🚀 Almacenar datos de un usuario | `u2.` para agregar datos, Un struct anidado con otro struct y comparación de structs `==` |
 | `05-funciones y métodos` | 😊 Creación de funciones | `newuser()` para crear un usuario con datos de él, y función `Disabled()` para poner en estado inactivo a cualquier usuario creado |
+| `06-Punteros` | 👆 Asignar un puntero | `*User` para crear un puntero a una variable en este caso user `&User` Para obtener la dirección de memoria de esa variable |
+| `06-Practica de calculadora` | 🧮 Creación de una calculadora | Se puso a prueba mucho de los conocimientos aprendidos en este repositorio para hacer una calculadora sencilla |
 
 ---
 
