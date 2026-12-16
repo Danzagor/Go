@@ -51,16 +51,16 @@ func main() {
 	reader := bufio.NewReader(os.Stdin)
 
 	for {
-		fmt.Println("\n BIENVENIDO A MI CALCULADORA ")
+		fmt.Println("\n Welcome to my calculator ")
 		fmt.Println("1. Sum")
 		fmt.Println("2. Subtract")
 		fmt.Println("3. Multiply")
 		fmt.Println("4. Divide")
-		fmt.Println("0. Salir")
+		fmt.Println("0. Exit")
 
 		opcion, err := Readoption(reader)
 		if err != nil {
-			fmt.Println("Entrada inválida: escribe un número.")
+			fmt.Println("Invalid input: please enter a number.")
 			continue
 		}
 
@@ -141,10 +141,10 @@ func main() {
 			fmt.Printf("The quotient of %d and %d is %.2f \n", a, b, result)
 
 		case 0:
-			fmt.Println("¡Hasta luego!")
+			fmt.Println("See you later!")
 			return
 		default:
-			fmt.Println("Opción no válida, intenta de nuevo.")
+			fmt.Println("Invalid option. Please try again.")
 		}
 	}
 }
