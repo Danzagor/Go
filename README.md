@@ -25,11 +25,11 @@ Bienvenido a mi bitácora personal de **Go (Golang)** 🎯. Aquí guardo mis exp
 | `04-structs/` | 🚀 Almacenar datos de un usuario | `u2.` para agregar datos, Un struct anidado con otro struct y comparación de structs `==` |
 | `05-funciones y métodos` | 😊 Creación de funciones | `newuser()` para crear un usuario con datos de él, y función `Disabled()` para poner en estado inactivo a cualquier usuario creado |
 | `06-Punteros` | 👆 Asignar un puntero | `*User` para crear un puntero a una variable en este caso user `&User` Para obtener la dirección de memoria de esa variable |
-| `06-Practica de calculadora` | 🧮 Creación de una calculadora | Se puso a prueba mucho de los conocimientos aprendidos en este repositorio para hacer una calculadora sencilla |
+| `07-Practica de calculadora` | 🧮 Creación de una calculadora | Se puso a prueba mucho de los conocimientos aprendidos en este repositorio para hacer una calculadora sencilla |
 
 ---
 
-## 🎮 Cómo ponerlo a andar
+## 🎮 Cómo ponerlo a funcionar
 
 Entra a la carpeta del reto y dale vida desde la terminal:
 
